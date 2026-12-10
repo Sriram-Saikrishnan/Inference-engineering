@@ -1,0 +1,2 @@
+uncached 32:   2.21 s   cached 32: 1.99 s   (1.1x, L4)   same text: yes
+steps 32:      uncached grow 1.1x (early 65 ms -> late 72 ms) | cached flat after the prefill step (1.00x)

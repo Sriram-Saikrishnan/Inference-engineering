@@ -1,0 +1,2 @@
+uncached 512:   62.00 s   cached 512: 31.99 s   (1.9x, L4)   same text: no, diverged at generated token 47 of 512
+steps 512:      uncached grow 2.7x (early 65 ms -> late 178 ms) | cached flat after the prefill step (1.01x)

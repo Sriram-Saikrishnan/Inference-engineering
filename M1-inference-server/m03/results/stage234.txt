@@ -1,0 +1,4 @@
+cache/token:    131072 bytes  (2 x 32 x 8 x 128 x 2, from real shapes)
+weights+rt:     15,514 MiB (~16.3 GB, nvidia-smi after load)   capacity: 23,034 MiB (~24.2 GB)   allowance: 2 GB   budget: ~5.9 GB
+cross-check:    mem_get_info free 7,051 MiB vs capacity - used 7,520 MiB
+envelope:       4K -> 10 req | 32K -> 1 req | 128K -> 0 req   (one request max ~44K tokens)
