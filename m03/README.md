@@ -4,7 +4,7 @@ I measured what the KV cache saves in time, what it costs in memory, and how man
 
 **Setup:** Llama 3.1 8B (BF16) on one NVIDIA L4 (24 GB), Jarvis Labs, transformers 5.20.2, torch 2.14.1.
 
-![Time per token, with vs without KV cache](step_times_l4.png)
+![Time per token, with vs without KV cache](Inference-engineering/m03/results/step_times_l4.png)
 
 ## Results
 
@@ -19,7 +19,7 @@ I measured what the KV cache saves in time, what it costs in memory, and how man
 | Requests that fit at 4K / 32K / 128K | 10 / 1 / 0 |
 | Longest single request | ~45K tokens |
 
-![KV cache per request vs context length](kv_cache_l4.png)
+![KV cache per request vs context length](Inference-engineering/m03/results/kv_cache_l4.png)
 
 ## What I learnt
 
