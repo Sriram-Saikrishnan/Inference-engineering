@@ -34,8 +34,8 @@ I measured what the KV cache saves in time, what it costs in memory, and how man
 | `loops.py` | Times one loop (`uncached` or `cached`) in a fresh process |
 | `compare.py` | Compares totals, text and step shape for one length |
 | `measure.py` | Per-token KV price, memory budget and envelope |
-| `make_memory.sh` | Assembles `memory.md` from the results |
-| `memory.md` | The measured record |
+| `make_memory.sh` | Assembles [`../memory.md`](../memory.md) from the results |
+| `results/` | Raw timings and the lines that go into `memory.md` |
 
 ## Run it
 

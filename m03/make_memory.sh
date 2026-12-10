@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
-# make_memory.sh - assemble memory.md in the llm-server repo from the result files
+# make_memory.sh - assemble memory.md at the repo root from the result files
 set -e
 HERE="$(cd "$(dirname "$0")" && pwd)"
-REPO="${REPO:-/home/lab/llm-server}"
+REPO="${REPO:-$(cd "$HERE/.." && pwd)}"
 GPU="$(nvidia-smi --query-gpu=name,driver_version --format=csv,noheader | head -1 | sed 's/, / | driver /')"
 {
   echo "# memory.md - measured $(date +%F)"

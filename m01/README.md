@@ -1,4 +1,4 @@
-# llm-server
+# Module 01: First LLM on a cloud GPU (llm-server)
 
 A minimal, reproducible GPU inference server for **Llama 3.1 8B (base)**, built with FastAPI and Hugging Face Transformers. It is deliberately naive: one model, one GPU, one request at a time. It serves as a baseline for later benchmarking and for comparison against real inference engines.
 
@@ -46,6 +46,7 @@ It is not " Paris": this is a base model that continues text. Output on other GP
 | `requirements.txt` | Pinned Python dependencies (output of `pip freeze`). |
 | `.gitignore` | Ignores `.venv/`. |
 | `server.md` | Record of what ran where, with the greedy check. |
+| `req.json`, `req2.json` | Sample request bodies for `curl -d "@req.json"`. |
 
 The model weights are not in this repository. They download from the Hugging Face Hub.
 
@@ -54,7 +55,7 @@ The model weights are not in this repository. They download from the Hugging Fac
 You need about 16 GB of free GPU memory for the weights plus headroom, and about 16 GB of disk for the download. Run these on the GPU machine.
 
 ```bash
-git clone <this-repo-url> llm-server && cd llm-server
+git clone <this-repo-url> Inference-engineering && cd Inference-engineering/m01
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 
